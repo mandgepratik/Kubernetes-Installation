@@ -4,7 +4,7 @@ This project provides two different ways to install and set up Kubernetes. Each 
 
 ---
 
-# 1. Minikube Installation (`minikube-installation`)
+# 1. Minikube Installation
 
 ## Purpose
 
@@ -29,7 +29,7 @@ Set up a local Kubernetes cluster using **Minikube** with the Docker driver.
 
 ---
 
-# 2. kubeadm Installation (`kubeadm-installation`)
+# 2. kubeadm Installation
 
 ## Purpose
 
