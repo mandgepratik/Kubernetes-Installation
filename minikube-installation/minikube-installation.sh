@@ -1,4 +1,5 @@
 #!/bin/bash
+set -e
 # install minikube environment
 
 # install kubectl

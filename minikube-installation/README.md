@@ -50,12 +50,13 @@ sudo systemctl start docker
 
 ### Step 4: Add User to the Docker Group
 
-Add the current user to the Docker group and apply the changes.
+Add the current user to the Docker group so you can run `docker` without `sudo`.
 
 ```bash
 sudo usermod -aG docker $USER
-newgrp docker
 ```
+
+> **Note:** Group membership changes don't apply to your current shell. Log out and log back in (or run `newgrp docker` in an interactive terminal) before continuing — don't put `newgrp` inside a script, since it opens a new subshell and will hang non-interactive execution.
 
 ---
 

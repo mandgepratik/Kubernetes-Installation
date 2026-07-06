@@ -19,7 +19,8 @@ Set up a local Kubernetes cluster using **Minikube** with the Docker driver.
 ## Contents
 
 - **README.md** – Step-by-step installation guide.
-- **install.sh** – Script containing the same commands as the README.
+- **docker-installation.sh** – Installs Docker on the local machine.
+- **minikube-installation.sh** – Installs kubectl and Minikube, then starts the cluster.
 
 ## Why Use Minikube?
 
@@ -44,9 +45,9 @@ Set up a Kubernetes cluster using **kubeadm** on AWS EC2 or virtual machines.
 ## Contents
 
 - **README.md** – Complete installation and configuration guide.
-- **docker-install.sh** – Installs Docker and required container runtime.
-- **master-node-setup.sh** – Configures the Kubernetes control plane (Master Node).
-- **worker-node-setup.sh** – Configures Worker Nodes and joins them to the cluster.
+- **docker-installation.sh** – Installs Docker and required container runtime.
+- **master-node.sh** – Configures the Kubernetes control plane (Master Node).
+- **worker-node.sh** – Configures Worker Nodes so they're ready to join the cluster.
 
 ## Why Use kubeadm?
 

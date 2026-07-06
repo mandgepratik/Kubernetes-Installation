@@ -3,8 +3,10 @@ set -e
 
 echo "===== Docker Installation Script ====="
 
-# Remove old versions
-sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc | cut -f1) -y || true
+# Remove old versions (ignore errors for packages that aren't installed)
+for pkg in docker.io docker-compose docker-compose-v2 docker-doc podman-docker containerd runc; do
+    sudo apt remove -y "$pkg" 2>/dev/null || true
+done
 
 # Add Docker's official GPG key:
 sudo apt update

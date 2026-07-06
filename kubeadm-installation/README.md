@@ -91,9 +91,8 @@ Type: Custom TCP (30000-32767) Source: 0.0.0.0/0
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/theshubhamgour/kubernetes-tutorial
-cd kubernetes-tutorial
-cd 1-install-kubernetes
+git clone https://github.com/mandgepratik/Kubernetes-Installation.git
+cd Kubernetes-Installation/kubeadm-installation
 ```
 
 ---
@@ -103,8 +102,8 @@ cd 1-install-kubernetes
 Run the following script on **every node** before running the master or worker setup.
 
 ```bash
-chmod +x docker-install.sh
-./docker-install.sh
+chmod +x docker-installation.sh
+./docker-installation.sh
 ```
 
 ---
@@ -112,8 +111,8 @@ chmod +x docker-install.sh
 ## Step 3: Run the Master Setup Script
 
 ```bash
-chmod +x k8s-master-clean.sh
-./master-node-setup.sh
+chmod +x master-node.sh
+./master-node.sh
 ```
 
 ---
@@ -149,9 +148,8 @@ Copy this command. It will be used to join the worker nodes.
 ## Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/theshubhamgour/kubernetes-tutorial
-cd kubernetes-tutorial
-cd 1-install-kubernetes
+git clone https://github.com/mandgepratik/Kubernetes-Installation.git
+cd Kubernetes-Installation/kubeadm-installation
 ```
 
 ---
@@ -160,7 +158,7 @@ cd 1-install-kubernetes
 
 ```bash
 chmod +x *.sh
-./worker-node-setup.sh
+./worker-node.sh
 ```
 
 ---
